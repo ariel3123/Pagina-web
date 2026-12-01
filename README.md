@@ -18,4 +18,3 @@ Dispensador automatizado de alimento y agua para pollos de engorde.
 
 ## Enlaces
 - Repositorio: https://github.com/ariel3123/Pagina-web
-- Página web: (pega aquí el enlace de GitHub Pages, si lo tienen)
